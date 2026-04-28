@@ -7,6 +7,14 @@ source ~/.local/share/omarchy/default/bash/rc
 
 # Add your own exports, aliases, and functions here.
 #
+# Chrome export for flutter
+export CHROME_EXECUTABLE="/usr/bin/chromium"
+#
+#
+# Exports
+export PATH="$HOME/.local/bin/:$HOME/Development/flutter/bin/:$PATH"
+#
+#
 # Make an alias for invoking commands you use constantly
 # alias p='python'
 ## Adding my aliease in a seperate file 
